@@ -1,4 +1,4 @@
-> > > **¡Bienvenido a la wiki de Focus!**
+# **¡Bienvenido a la wiki de Focus!**
 ***
 
 ### Aqui encontraras toda la informacion relacionada con los comandos de Focus.
